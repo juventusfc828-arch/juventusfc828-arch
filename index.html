@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كرة القدم 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="teamSelection">
+        <h2>اختر فريقك</h2>
+        <button onclick="selectTeam('esperance')">الترجي</button>
+        <button onclick="selectTeam('barcelona')">برشلونة</button>
+    </div>
+
+    <div id="gameArea">
+        <div id="player"></div>
+        <div id="goalkeeper"></div>
+        <div id="ball"></div>
+    </div>
+
+    <div id="info">
+        <p>النقاط: <span id="score">0</span></p>
+        <p>الوقت: <span id="time">5</span> دقيقة</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #2E7D32;
+    color: white;
+}
+
+#gameArea {
+    position: relative;
+    margin: 20px auto;
+    width: 900px;
+    height: 500px;
+    border: 3px solid #fff;
+    background-size: cover;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#player {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    bottom: 20px;
+    left: 425px;
+    border-radius: 50%;
+    background-size: cover;
+}
+
+#goalkeeper {
+    position: absolute;
+    width: 100px;
+    height: 20px;
+    top: 0;
+    left: 400px;
+    border-radius: 5px;
+    background-size: cover;
+}
+
+#ball {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    bottom: 80px;
+    left: 438px;
+    border-radius: 50%;
+    background: url('assets/ball.png') no-repeat center center;
+    background-size: cover;
+}
+
+#teamSelection {
+    margin: 20px auto;
+}
+
+#info { margin-top: 10px; }

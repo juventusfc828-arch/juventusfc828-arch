@@ -1,0 +1,1 @@
+player.style.backgroundImage = "url('assets/player_esperance1.png')";
